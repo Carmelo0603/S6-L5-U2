@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/style/custom-bootstrap.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+    <title>Netflix clone Account</title>
+
+    <style>
+      body {
+        background-color: white;
+        color: #333;
+      }
+
+      .btn-cancel {
+        background-color: #e6e6e6;
+        color: black;
+        box-shadow: 0 1px 0 rgba(0, 0, 0, 0.05);
+        border: none;
+        width: 100%;
+      }
+
+      .account-link {
+        color: #0073e6;
+        text-decoration: none;
+      }
+      .account-link:hover {
+        text-decoration: underline;
+      }
+
+      .bg-light-gray {
+        background-color: #f4f4f4;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid px-4">
+          <a class="navbar-brand" href="index.html">
+            <img src="assets/netflix_logo.png" style="width: 100px; height: auto" alt="Netflix" />
+          </a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0"></ul>
+
+            <div class="d-flex align-items-center gap-3 text-white">
+              <div class="dropdown">
+                <a class="nav-link dropdown-toggle d-flex align-items-center gap-2" href="#" role="button" data-bs-toggle="dropdown">
+                  <img src="assets/avatar.png" alt="User" width="35" height="35" class="rounded" />
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark">
+                  <li><a class="dropdown-item" href="profile.html">Manage Profiles</a></li>
+                  <li><a class="dropdown-item" href="#">Account</a></li>
+                  <li><a class="dropdown-item" href="#">Signout Netflix</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container mt-5 mb-5">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-10 px-4">
+          <h2 class="border-bottom border-2 pb-3 mb-4 text-secondary fw-normal">Account</h2>
+
+          <div class="row border-bottom pb-4 mb-4">
+            <div class="col-12 col-md-4 mb-3">
+              <h6 class="text-secondary mb-3">MEMBERSHIP & BILLING</h6>
+              <button class="btn btn-cancel py-2 shadow-sm">Cancel Membership</button>
+            </div>
+
+            <div class="col-12 col-md-8">
+              <div class="d-flex justify-content-between mb-2">
+                <span class="fw-bold">student@strive.school</span>
+                <a href="#" class="account-link">Change account email</a>
+              </div>
+              <div class="d-flex justify-content-between mb-2">
+                <span class="text-muted">Password: ********</span>
+                <a href="#" class="account-link">Change password</a>
+              </div>
+              <div class="d-flex justify-content-between mb-4">
+                <span class="text-muted">Phone: 012 345 6789</span>
+                <a href="#" class="account-link">Change phone number</a>
+              </div>
+
+              <div class="border-top pt-3">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <div class="d-flex align-items-center gap-2">
+                    <i class="bi bi-paypal fs-5"></i>
+                    <span class="fw-bold fst-italic">PayPal</span>
+                    <span class="fw-bold">admin@strive.school</span>
+                  </div>
+                  <a href="#" class="account-link">Update payment info</a>
+                </div>
+                <div class="d-flex justify-content-end">
+                  <a href="#" class="account-link">Billing details</a>
+                </div>
+              </div>
+
+              <div class="border-top mt-3 pt-3 d-flex justify-content-end">
+                <a href="#" class="account-link">Redeem gift card or promo code</a>
+              </div>
+              <div class="d-flex justify-content-end mt-2">
+                <a href="#" class="account-link">Where to buy gift cards</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row border-bottom mb-4">
+            <div class="col-12 col-md-4 mb-3">
+              <h6 class="text-secondary">PLAN DETAILS</h6>
+            </div>
+            <div class="col-12 col-md-8">
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="fw-bold">Premium</span>
+                  <span class="badge border border-secondary text-secondary rounded-1">ULTRA HD</span>
+                </div>
+                <a href="#" class="account-link">Change plan</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row border-bottom pb-4 mb-4">
+            <div class="col-12 col-md-4 mb-3">
+              <h6 class="text-secondary">SETTINGS</h6>
+            </div>
+
+            <div class="col-12 col-md-8">
+              <ul class="list-unstyled d-flex flex-column gap-2">
+                <li><a href="#" class="account-link">Parental controls</a></li>
+                <li><a href="#" class="account-link">Test participation</a></li>
+                <li><a href="#" class="account-link">Manage download devices</a></li>
+                <li><a href="#" class="account-link">Activate a device</a></li>
+                <li><a href="#" class="account-link">Recent device streaming activity</a></li>
+                <li><a href="#" class="account-link">Sign out of all devices</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="row pb-4 mb-4">
+            <div class="col-12 col-md-4 mb-3">
+              <h6 class="text-secondary">MY PROFILE</h6>
+            </div>
+
+            <div class="col-12 col-md-8">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="d-flex align-items-center gap-2">
+                  <img src="assets/avatar.png" alt="Profile" width="30" height="30" class="rounded" />
+                  <span class="fw-bold">Strive Student</span>
+                </div>
+                <div>
+                  <a href="profile.html" class="account-link fw-bold row">Manage profiles</a>
+                  <a href="profile.html" class="account-link fw-bold row">Add profile email </a>
+                </div>
+              </div>
+
+              <div class="row mt-3">
+                <div class="col-md-6">
+                  <ul class="list-unstyled d-flex flex-column gap-2">
+                    <li><a href="#" class="account-link">Language</a></li>
+                    <li><a href="#" class="account-link">Playback settings</a></li>
+                    <li><a href="#" class="account-link">Subtitle appearance</a></li>
+                  </ul>
+                </div>
+
+                <div class="col-md-6">
+                  <ul class="list-unstyled d-flex flex-column gap-2">
+                    <li><a href="#" class="account-link">Viewing activity</a></li>
+                    <li><a href="#" class="account-link">Ratings</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="./assets/script/js-bootstrap-dist/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

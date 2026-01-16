@@ -1,0 +1,40 @@
+@import "./scss/functions";
+@import "./scss/variables";
+
+$font-size-7: 0.875rem;
+$font-size-8: 0.75rem;
+$font-size-9: 0.6rem;
+
+$new-font-sizes: (
+  7: $font-size-7,
+  8: $font-size-8,
+  9: $font-size-9,
+);
+
+$font-sizes: map-merge($font-sizes, $new-font-sizes);
+
+$netflix-red: #e50914;
+$netflix-dark: #121212;
+
+$new-theme-colors: (
+  "netflix": $netflix-red,
+  "dark-base": $netflix-dark,
+);
+
+$theme-colors: map-merge($theme-colors, $new-theme-colors);
+
+$new-spacers: (
+  6: $spacer * 4,
+  7: $spacer * 5,
+  8: $spacer * 6,
+);
+
+$spacers: map-merge($spacers, $new-spacers);
+
+[data-bs-theme="dark"] {
+  --bs-body-bg: #{$netflix-dark};
+  --bs-body-bg-rgb: 20, 20, 20;
+}
+
+//sempre alla fine
+@import "./scss/bootstrap.scss";
